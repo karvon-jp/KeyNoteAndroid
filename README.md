@@ -46,3 +46,10 @@ Build an APK from Android Studio using **Build → Build Bundle(s) / APK(s) → 
 ## Important safety note
 
 Always work on copies of important notebooks. This early app only supports Save As, so it does not overwrite the source file. Test saved files in Windows KeyNote NF 2.1.3.1 before relying on them as your only copy.
+
+##  Original Program Credit
+
+- Original project: KeyNote-NF
+- Author: Daniel Prado (dpradov)
+- Original repository: https://github.com/dpradov/keynote-nf
+- Licence: Mozilla Public License 2.0
